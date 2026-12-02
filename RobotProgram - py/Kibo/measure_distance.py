@@ -17,9 +17,9 @@ with ev3.EV3(protocol=ev3.BLUETOOTH, host=MAC_ADDRESS) as brick:
             if distance is None:
                 print("sees nothing")
             else:
-                distanceInCm = distance * 100
-                readings.append(distanceInCm)
-                print(f"{distanceInCm:6.1f} cm")
+                distance_cm = distance * 100
+                readings.append(distance_cm)
+                print(f"{distance_cm:6.1f} cm")
             time.sleep(0.5)
     except KeyboardInterrupt:
         pass
