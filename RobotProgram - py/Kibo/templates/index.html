@@ -5,14 +5,15 @@
     <title>Kibo</title>
 </head>
 <body>
-    <h1>Welcome to Kibo site</h1> <br> <br>
-    <button onclick="feed()">Feed</button>
+    <h1>Welcome to the Kibo site</h1> <br> <br>
+    <button onclick="giveFood()">Feed</button>
     <p id="p1"></p>
+    
     <script>
-        async function feed() {
-            const response = await fetch("/feed", {method: "POST" });
+        async function giveFood() {
+            const response = await fetch("/give-food", {method: "POST" });
             const text = await response.text();
-            document.getElementById("p1").textContent = text
+            document.getElementById("p1").textContent = text;
         }
     </script>
 </body>
