@@ -15,17 +15,16 @@ class RobotController:
 
         while True:
             command = self.commands.get()
-
-            if command["command"] == "give_food":
-                if "grams" in command:
-                    try:
-                        robot.give_food(command["grams"])
-                    except Exception as e:
-                        print(e)
-                else:
-                    raise ValueError("command 'give_food' requires 'grams'")
-            else:
-                raise ValueError(f"unknown command: {command!r}")
+            try:
+                match command:
+                    case {"command": "give_food", "grams": grams}:
+                        robot.give_food(grams)
+                    case {"command": "give_food"}:
+                        raise ValueError("command 'give_food' requires 'grams'")
+                    case _:
+                        raise ValueError("unknown command")
+            except Exception as e:
+                print(f"Command {command!r} failed:{e}")
 
     def start(self):
         t = threading.Thread(target=self.run, daemon=True)

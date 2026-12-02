@@ -4,7 +4,7 @@ import time
 FULL_BOWL_DISTANCE_CM = 12
 GRAMS_PER_CELL = 10
 DEGREES_PER_CELL = 120  # 360 / 3 cells
-count_of_food_in_container_grams = 1000  # TODO: temporary, will be replaced by real tracking later
+count_of_food_in_container_grams = 1000  #TODO: temporary, will be replaced by real tracking later
 
 
 class Robot:
