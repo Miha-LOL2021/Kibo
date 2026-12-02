@@ -5,9 +5,9 @@ from Robot import Robot, DEGREES_PER_CELL
 robot = Robot("00:16:53:82:FA:E4")
 
 for n in range(3):
-    start = robot.MotorC.position
+    start = robot.motorC.position
     robot.TurnRoller(DEGREES_PER_CELL)
-    end = robot.MotorC.position
+    end = robot.motorC.position
     print(f"Turn {n + 1}: {start} -> {end} (moved {end - start} degrees)")
 
-robot.MotorC.stop(brake=False)  # release the brake
+robot.motorC.stop(brake=False)  # release the brake
