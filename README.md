@@ -17,8 +17,6 @@ Food is in a container with a roller. Every turn of the roller drops one portion
 - `server.py` - the site
 - `robot_controller.py` - the queue and the thread that talks to the robot
 - `robot.py` - motors and sensor
-- `measure_distance.py` - prints what the sensor sees (for calibration)
-- `test_roller.py` - turns the roller 3 times to check it
 
 ## Running
 
